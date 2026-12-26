@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TiyakLunas | Healthcare Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">
+                <i data-lucide="heart-pulse"></i>
+            </div>
+
+            <div>
+                <h2>TiyakLunas</h2>
+                <span>HEALTHCARE PLATFORM</span>
+            </div>
+        </div>
+
+        <div class="nav-label">MAIN MENU</div>
+
+        <nav class="navigation">
+
+            <button class="nav-item active" data-page="dashboard">
+                <i data-lucide="layout-dashboard"></i>
+                <span>Dashboard</span>
+            </button>
+
+            <button class="nav-item" data-page="medicines">
+                <i data-lucide="pill"></i>
+                <span>Free Medicines</span>
+            </button>
+
+            <button class="nav-item" data-page="prices">
+                <i data-lucide="store"></i>
+                <span>Medicine Prices</span>
+            </button>
+
+            <button class="nav-item" data-page="facilities">
+                <i data-lucide="hospital"></i>
+                <span>Health Facilities</span>
+            </button>
+
+            <button class="nav-item" data-page="emergency">
+                <i data-lucide="ambulance"></i>
+                <span>Emergency Finder</span>
+            </button>
+
+            <button class="nav-item" data-page="firstaid">
+                <i data-lucide="heart-pulse"></i>
+                <span>First Aid Guide</span>
+            </button>
+
+            <button class="nav-item" data-page="followups">
+                <i data-lucide="message-square"></i>
+                <span>SMS Follow-ups</span>
+            </button>
+
+        </nav>
+
+        <!-- SIDEBAR BOTTOM -->
+        <div class="sidebar-bottom">
+
+            <div class="help-card">
+                <i data-lucide="headset"></i>
+
+                <h4>Need assistance?</h4>
+
+                <p>
+                    Access healthcare information and support.
+                </p>
+
+                <button onclick="alert('Support page coming soon!')">
+                    Get Help
+                </button>
+            </div>
+
+            <div class="profile">
+
+                <div class="avatar">TL</div>
+
+                <div class="profile-info">
+                    <strong>Administrator</strong>
+                    <span>System Account</span>
+                </div>
+
+                <i data-lucide="more-vertical"></i>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <button class="menu-btn" id="menuBtn">
+                <i data-lucide="menu"></i>
+            </button>
+
+            <div class="breadcrumb">
+                <span>Pages</span>
+                <i data-lucide="chevron-right"></i>
+                <strong id="pageTitle">Dashboard</strong>
+            </div>
+
+            <div class="top-actions">
+
+                <button class="icon-btn" title="Notifications">
+                    <i data-lucide="bell"></i>
+                </button>
+
+                <div class="top-avatar">TL</div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <div class="content">
+
+
+            <!-- DASHBOARD -->
+            <section class="page active" id="dashboard">
+
+                <!-- WELCOME SECTION -->
+                <div class="welcome">
+
+                    <div>
+                        <span class="eyebrow">
+                            HEALTHCARE OVERVIEW
+                        </span>
+
+                        <h1>
+                            Your health, <span>within reach.</span>
+                        </h1>
+
+                        <p>
+                            Find medicines, healthcare services,
+                            and nearby facilities.
+                        </p>
+                    </div>
+
+                    <div class="date-box">
+                        <i data-lucide="calendar-days"></i>
+                        <span id="currentDate"></span>
+                    </div>
+
+                </div>
+
+
+                <!-- HERO BANNER -->
+                <div class="hero-banner">
+
+                    <div class="hero-text">
+
+                        <span>TIYAKLUNAS HEALTHCARE</span>
+
+                        <h2>
+                            Better access.<br>
+                            Better healthcare.
+                        </h2>
+
+                        <p>
+                            Discover available healthcare resources
+                            in your community.
+                        </p>
+
+                        <button onclick="showPage('facilities')">
+                            Explore Facilities
+                            <i data-lucide="arrow-right"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="hero-decoration">
+                        <i data-lucide="heart-pulse"></i>
+                    </div>
+
+                </div>
+
+
+                <!-- HEALTHCARE UPDATES -->
+                <div class="section-heading">
+
+                    <div>
+                        <h2>Healthcare Updates</h2>
+
+                        <p>
+                            Sample community information
+                        </p>
+                    </div>
+
+                    <span class="demo-label">
+                        DEMO DATA
+                    </span>
+
+                </div>
+
+
+                <div class="updates-card">
+
+                    <div class="update-row">
+
+                        <div class="update-icon green">
+                            <i data-lucide="pill"></i>
+                        </div>
+
+                        <div class="update-details">
+                            <strong>
+                                Medicine inventory updated
+                            </strong>
+
+                            <span>
+                                Sample RHU inventory record
+                            </span>
+                        </div>
+
+                        <span class="update-time">
+                            Demo
+                        </span>
+
+                    </div>
+
+
+                    <div class="update-row">
+
+                        <div class="update-icon blue">
+                            <i data-lucide="hospital"></i>
+                        </div>
+
+                        <div class="update-details">
+                            <strong>
+                                Facility information updated
+                            </strong>
+
+                            <span>
+                                Sample healthcare facility record
+                            </span>
+                        </div>
+
+                        <span class="update-time">
+                            Demo
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- FREE MEDICINES -->
+            <section class="page" id="medicines">
+
+                <div class="page-heading">
+
+                    <span class="eyebrow">
+                        HEALTHCARE RESOURCES
+                    </span>
+
+                    <h1>Free Medicine Locator</h1>
+
+                    <p>
+                        Find available public medicine resources in your area.
+                    </p>
+
+                </div>
+
+
+                <div class="search-panel">
+
+                    <i data-lucide="search"></i>
+
+                    <input
+                        id="medicineSearch"
+                        type="text"
+                        placeholder="Search medicine name..."
+                    >
+
+                    <button onclick="searchItems('medicineSearch','medicine-list')">
+                        Search
+                    </button>
+
+                </div>
+
+
+                <div class="filter-row">
+                    <span>Available medicine records</span>
+                    <span class="demo-label">DEMO DATA</span>
+                </div>
+
+
+                <div class="data-grid" id="medicine-list">
+
+                    <div class="data-card">
+
+                        <div class="data-icon green">
+                            <i data-lucide="pill"></i>
+                        </div>
+
+                        <h3>Paracetamol</h3>
+
+                        <p>Sample Barangay Health Center</p>
+
+                        <span class="availability">
+                            Sample: Available
+                        </span>
+
+                        <small>
+                            Last updated: Demo record
+                        </small>
+
+                    </div>
+
+
+                    <div class="data-card">
+
+                        <div class="data-icon blue">
+                            <i data-lucide="pill"></i>
+                        </div>
+
+                        <h3>Lagundi</h3>
+
+                        <p>Sample Rural Health Unit</p>
+
+                        <span class="availability">
+                            Sample: Available
+                        </span>
+
+                        <small>
+                            Last updated: Demo record
+                        </small>
+
+                    </div>
+                    <div class="data-card">
+                        <div class="data-icon green">
+                            <i data-lucide="pill"></i>
+                        </div>
+
+                        <h3>Bioflu</h3>
+
+                        <p>Sample Dswd Center</p>
+
+                        <span class="availability"y>
+                             Sample: Available </span>
+
+                    <small> Last Updated: Demo record
+                          </small>
+                    
+                        </div>
+                   
+
+
+                    <div class="data-card">
+
+                        <div class="data-icon orange">
+                            <i data-lucide="pill"></i>
+                        </div>
+
+                        <h3>Amoxicillin</h3>
+
+                        <p>Sample Health Center</p>
+
+                        <span class="unavailable">
+                            Sample: Unavailable
+                        </span>
+
+                        <small>
+                            Last updated: Demo record
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- MEDICINE PRICES -->
+            <section class="page" id="prices">
+
+                <div class="page-heading">
+
+                    <span class="eyebrow">
+                        MEDICINE INFORMATION
+                    </span>
+
+                    <h1>Botika Price Finder</h1>
+
+                    <p>
+                        Compare sample medicine prices and generic information.
+                    </p>
+
+                </div>
+
+
+                <div class="search-panel">
+
+                    <i data-lucide="search"></i>
+
+                    <input
+                        id="priceSearch"
+                        type="text"
+                        placeholder="Search medicine..."
+                    >
+
+                    <button onclick="searchItems('priceSearch','price-list')">
+                        Search
+                    </button>
+
+                </div>
+
+
+                <div class="table-card">
+
+                    <div class="table-header">
+                        <h3>Medicine Comparison</h3>
+                        <span class="demo-label">DEMO DATA</span>
+                    </div>
+
+
+                    <div class="table-scroll">
+
+                        <table id="price-list">
+
+                            <thead>
+                                <tr>
+                                    <th>Medicine</th>
+                                    <th>Type</th>
+                                    <th>Sample Price</th>
+                                    <th>Pharmacy</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>Paracetamol 500mg</td>
+                                    <td>Generic</td>
+                                    <td>₱4.00</td>
+                                    <td>Mercury Drug</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Biogesic 500mg</td>
+                                    <td>Branded</td>
+                                    <td>₱5.50</td>
+                                    <td>Watsons</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Cetirizine 10mg</td>
+                                    <td>Generic</td>
+                                    <td>₱8.00</td>
+                                    <td>Watsons</td>
+                                </tr>
+                                <tr>
+                                    <td>Ibuprofen 200mg</td>
+                                    <td>Generic</td>
+                                    <td>₱4.70</td>
+                                    <td>Southstar Drug</td>
+    
+                                </tr>
+                                <tr></tr>
+                                <td>Medicol 200mg</td>
+                                <td>Branded</td>
+                                <td>₱7.00</td>
+                                <td>Mercury Drug</td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- HEALTH FACILITIES -->
+            <section class="page" id="facilities">
+
+                <div class="page-heading">
+
+                    <span class="eyebrow">
+                        LOCAL HEALTHCARE DIRECTORY
+                    </span>
+
+                    <h1>Health Facilities</h1>
+
+                    <p>
+                        Explore healthcare providers and available services.
+                    </p>
+
+                </div>
+
+
+                <div class="search-panel">
+
+                    <i data-lucide="search"></i>
+
+                    <input
+                        id="facilitySearch"
+                        type="text"
+                        placeholder="Search facility..."
+                    >
+
+                    <button onclick="searchItems('facilitySearch','facility-list')">
+                        Search
+                    </button>
+
+                </div>
+
+
+                <div class="data-grid" id="facility-list">
+
+                    <div class="data-card">
+
+                        <div class="data-icon green">
+                            <i data-lucide="hospital"></i>
+                        </div>
+
+                        <h3>Sample Rural Health Unit</h3>
+
+                        <p>Sample location</p>
+
+                        <span class="availability">
+                            Demo facility
+                        </span>
+
+                        <small>
+                            Services: General consultation
+                        </small>
+
+                    </div>
+
+
+                    <div class="data-card">
+
+                        <div class="data-icon blue">
+                            <i data-lucide="building-2"></i>
+                        </div>
+
+                        <h3>Sample Community Hospital</h3>
+
+                        <p>Sample location</p>
+
+                        <span class="availability">
+                            Demo facility
+                        </span>
+
+                        <small>
+                            Services: General services
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- EMERGENCY FINDER -->
+            <section class="page" id="emergency">
+
+                <div class="page-heading">
+
+                    <span class="eyebrow">
+                        EMERGENCY INFORMATION
+                    </span>
+
+                    <h1>Emergency Facility Finder</h1>
+
+                    <p>
+                        Find verified facilities and their listed capabilities.
+                    </p>
+
+                </div>
+
+
+                <div class="notice">
+
+                    <i data-lucide="alert-triangle"></i>
+
+                    <div>
+
+                        <strong>Important health notice</strong>
+
+                        <p>
+                            This directory is informational, not a diagnostic tool.
+                            For an emergency, contact local emergency services immediately.
+                            Do not wait for this website.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="data-grid">
+
+                    <div class="data-card">
+
+                        <div class="data-icon orange">
+                            <i data-lucide="hospital"></i>
+                        </div>
+
+                        <h3>Emergency Facility A</h3>
+
+                        <p>Sample location</p>
+
+                        <span class="availability">
+                            Demo record
+                        </span>
+
+                        <small>
+                            Capabilities require verification.
+                        </small>
+
+                    </div>
+
+
+                    <div class="data-card">
+
+                        <div class="data-icon blue">
+                            <i data-lucide="ambulance"></i>
+                        </div>
+
+                        <h3>Emergency Facility B</h3>
+
+                        <p>Sample location</p>
+
+                        <span class="availability">
+                            Demo record
+                        </span>
+
+                        <small>
+                            Capabilities require verification.
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- FIRST AID GUIDE -->
+            <section class="page" id="firstaid">
+
+                <div class="page-heading">
+
+                    <span class="eyebrow">
+                        HEALTH EDUCATION
+                    </span>
+
+                    <h1>First Aid & Herbal Guide</h1>
+
+                    <p>
+                        Access basic health information, even with limited connectivity.
+                    </p>
+
+                </div>
+
+
+                <div class="notice">
+
+                    <i data-lucide="info"></i>
+
+                    <div>
+
+                        <strong>Educational information only</strong>
+
+                        <p>
+                            Use official DOH and PITAHC guidance.
+                            This guide does not replace professional medical care.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="data-grid">
+
+                    <div class="data-card">
+
+                        <div class="data-icon green">
+                            <i data-lucide="book-open"></i>
+                        </div>
+
+                        <h3>Basic First Aid</h3>
+
+                        <p>
+                            Educational emergency information
+                        </p>
+
+                        <span class="availability">
+                            Reference guide
+                        </span>
+
+                    </div>
+
+
+                    <div class="data-card">
+
+                        <div class="data-icon purple">
+                            <i data-lucide="leaf"></i>
+                        </div>
+
+                        <h3>Medicinal Plants</h3>
+
+                        <p>
+                            Official herbal medicine references
+                        </p>
+
+                        <span class="availability">
+                            Reference guide
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- SMS FOLLOW-UPS -->
+            <section class="page" id="followups">
+
+                <div class="page-heading">
+
+                    <span class="eyebrow">
+                        PATIENT CARE MANAGEMENT
+                    </span>
+
+                    <h1>SMS Follow-up System</h1>
+
+                    <p>
+                        Manage patient reminders and follow-up schedules.
+                    </p>
+
+                </div>
+
+
+                <div class="form-card">
+
+                    <h3>Create a Follow-up Reminder</h3>
+
+
+                    <form id="reminderForm">
+
+                        <label>Patient name</label>
+
+                        <input
+                            type="text"
+                            id="patientName"
+                            placeholder="Enter patient name"
+                            required
+                        >
+
+
+                        <label>Mobile number</label>
+
+                        <input
+                            type="tel"
+                            id="phoneNumber"
+                            placeholder="09XXXXXXXXX"
+                            required
+                        >
+
+
+                        <label>Reminder date</label>
+
+                        <input
+                            type="date"
+                            id="reminderDate"
+                            required
+                        >
+
+
+                        <label>Reminder category</label>
+
+                        <select id="reminderType">
+                            <option>Follow-up appointment</option>
+                            <option>Health center visit</option>
+                            <option>Medicine reminder</option>
+                        </select>
+
+
+                        <button type="submit" class="submit-btn">
+
+                            <i data-lucide="calendar-plus"></i>
+
+                            Save Reminder
+
+                        </button>
+
+                    </form>
+
+
+                    <p id="formMessage" class="form-message"></p>
+
+                    <small>
+                        Demo only: saving a reminder does not send an actual SMS.
+                    </small>
+
+                </div>
+
+            </section>
+
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+<script src="script.js"></script>
+
+<script>
+    lucide.createIcons();
+</script>
+
+</body>
+</html>
